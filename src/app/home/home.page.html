@@ -1,0 +1,53 @@
+<ion-header>
+  <ion-toolbar class="card-background-color">
+    <ion-title class="font">
+      Shep Daycare
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+<ion-content>
+  <ion-grid>
+    <ion-row> <!--TODO: Add more cards after learning instantiation-->
+      @for(item of arrayOfSheep; track $index) {
+        <app-sheepdisplay [sheepToDisplay]="item"></app-sheepdisplay>
+      }
+    </ion-row>
+    <ion-row>
+      <ion-item class="card-background-color">
+        <ion-title class="font">New Pet</ion-title>
+      </ion-item>
+    </ion-row>
+    <ion-row>
+      <ion-list class="new-dog-list">
+
+        <ion-item class="card-background-color">
+          <ion-input class="font" label="Caretaker Name:" placeholder="Enter Your Name"></ion-input>
+        </ion-item>
+
+        <ion-item class="card-background-color">
+          <ion-input class="font" label="Name:" placeholder="Enter Your Pet's Name"></ion-input>
+        </ion-item>
+
+        <ion-item class="card-background-color">
+          <ion-input class="font" label="Breed:" placeholder="Enter Your Pet's Breed"></ion-input>
+        </ion-item>
+
+        <ion-item class="card-background-color">
+          <ion-input class="font" label="Age:" placeholder="Enter Your Pet's Age"></ion-input>
+        </ion-item>
+
+        <ion-item class="card-background-color">
+          <ion-input class="font" label="Sex:" placeholder="Enter Your Pet's Sex"></ion-input>
+        </ion-item>
+
+        <ion-item class="card-background-color">
+          <ion-input class="font" label="Notes:" placeholder="Enter Any Behavioral Notes"></ion-input>
+        </ion-item>
+
+        <ion-item class="card-background-color">
+          <ion-button class="font">Register New Sheep</ion-button>
+        </ion-item>
+      </ion-list>
+    </ion-row>
+  </ion-grid>
+</ion-content>

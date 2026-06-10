@@ -1,0 +1,7 @@
+{
+  "name": "Dog_Daycare",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
